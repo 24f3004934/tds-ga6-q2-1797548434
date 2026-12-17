@@ -1,0 +1,5 @@
+import json, urllib.request
+
+# Script to fetch chart and extract date/values
+url = 'https://ds.study.iitm.ac.in/'
+print('Automated agent running...')
